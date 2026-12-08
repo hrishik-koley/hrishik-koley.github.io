@@ -1,5 +1,5 @@
 baseURL = "https://hrishik-koley.github.io/"
-title   = "Hrishik Koley"
+title   = "Hrishik"
 languageCode = "en-us"
 theme = "hello-4s3ti"
 
@@ -228,7 +228,7 @@ disableHugoGeneratorInject = false
 
   [[params.social]]
     name = "github"
-    url  = "https://github.com/hrishikk013"
+    url  = "https://github.com/hrishik-koley"
 
   [[params.social]]
      name = "linkedin"
